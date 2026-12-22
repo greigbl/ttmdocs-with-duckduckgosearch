@@ -286,7 +286,7 @@ opentelemetry-sdk==1.33.0
 opentelemetry-semantic-conventions==0.54b0
 opentelemetry-semantic-conventions-ai==0.4.9
 opentelemetry-util-http==0.54b0
-orjson==3.10.18
+orjson==3.13.0
 ormsgpack==1.12.0
 overrides==7.7.0
 packaging==24.2
