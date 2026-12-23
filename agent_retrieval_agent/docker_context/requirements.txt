@@ -33,7 +33,7 @@ backports-tarfile==1.2.0 ; python_full_version < '3.12'
 banks==2.2.0
 bcrypt==4.3.0
 beautifulsoup4==4.13.4
-black==25.1.0
+black==26.10.1
 bleach==6.2.0
 blinker==1.9.0
 boto3==1.40.49
@@ -293,7 +293,7 @@ packaging==24.2
 pandas==2.2.3
 pandocfilters==1.5.1
 parso==0.8.4
-pathspec==0.12.1
+pathspec==1.1.1
 pdfminer-six==20250327
 pdfplumber==0.11.6
 pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
@@ -340,6 +340,7 @@ python-dateutil==2.9.0.post0
 python-dotenv==1.1.0
 python-json-logger==3.3.0
 python-multipart==0.0.20
+pytokens==0.4.1
 pytube==15.0.0
 pytz==2024.2
 pyvis==0.3.2
